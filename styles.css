@@ -1,0 +1,38 @@
+
+:root{--ink:#352b32;--muted:#766b70;--paper:#fffaf2;--gold:#b99158;--wine:#56364a;--green:#557767;--rose:#b87579}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(135deg,#fbf5eb,#f4ece2);color:var(--ink);font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+a{color:inherit}.wrap{width:min(100% - 32px,980px);margin:auto}.top{padding:22px 0}.back{display:inline-block;text-decoration:none;color:var(--wine);border-bottom:1px solid var(--gold);padding-bottom:4px;font-size:14px}
+.hero{position:relative;text-align:center;padding:68px 24px 58px;margin:18px auto 28px;background:rgba(255,250,242,.88);border:1px solid #dfcfb3;box-shadow:0 16px 45px #48313b12}
+.hero:before{content:"";position:absolute;inset:9px;border:1px solid #eadcc6;pointer-events:none}
+.kicker{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--green);font-weight:700}
+.bismillah{font-size:25px;color:var(--green);margin:0 0 18px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;color:var(--wine);font-size:clamp(38px,7vw,66px);line-height:1.15;margin:15px 0}
+.subtitle{font-family:Georgia,"Times New Roman",serif;font-size:clamp(20px,3vw,27px);color:#8b684f;margin:12px 0}
+.rule{width:90px;height:1px;background:var(--gold);margin:25px auto}
+.intro{max-width:650px;margin:0 auto;color:var(--muted);font-size:17px;line-height:1.7}
+.panel{background:#fffaf4;border:1px solid #e3d5c0;padding:28px;margin:20px auto;text-align:center;max-width:760px}
+.panel h2{font:400 28px Georgia,serif;color:var(--wine);margin:0 0 16px}
+.date{font:600 22px Georgia,serif;color:#785338;margin:12px 0}
+.detail{font-size:17px;line-height:1.8;margin:10px 0}
+.venue{font-size:16px;line-height:1.7;color:var(--muted);margin-top:14px}
+.map{display:inline-block;margin-top:12px;text-decoration:none;color:#76502f;border-bottom:1px solid var(--gold);padding-bottom:3px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.contact{background:#fffaf4;border:1px solid #e3d5c0;padding:22px;text-align:center;line-height:1.8}
+footer{text-align:center;padding:35px 12px 45px;color:var(--muted);font:16px Georgia,serif}
+.names{font:400 clamp(27px,5vw,42px) Georgia,serif;color:var(--wine);margin:10px 0}
+@media(max-width:650px){.hero{padding:52px 18px 44px}.contact-grid{grid-template-columns:1fr}.panel{padding:24px 18px}}
+
+/* Live wedding countdown */
+.countdown-wrap{max-width:760px;margin:24px auto 30px;padding:26px 18px;background:#fffaf4;border:1px solid #e3d5c0;text-align:center}
+.countdown-wrap h2{font:400 27px Georgia,serif;color:var(--wine);margin:0 0 8px}
+.countdown-note{color:var(--muted);font-size:14px;margin:0 0 18px}
+.countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:520px;margin:auto}
+.countdown-unit{padding:14px 6px;background:#f7efe4;border:1px solid #eadcc6}
+.countdown-value{display:block;font:400 clamp(25px,5vw,36px) Georgia,serif;color:var(--wine);font-variant-numeric:tabular-nums}
+.countdown-label{display:block;margin-top:5px;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#8b684f}
+.countdown-done{font:400 22px Georgia,serif;color:var(--green);padding:14px}
+@media(max-width:420px){.countdown-wrap{padding:22px 12px}.countdown{gap:6px}.countdown-unit{padding:12px 3px}.countdown-label{font-size:9px;letter-spacing:1px}}
+
+.home-countdowns{display:grid;grid-template-columns:1fr;gap:18px;max-width:650px;margin:18px auto 0}
+.home-countdown h3{font:400 19px Georgia,serif;color:var(--wine);margin:0 0 10px}
+.home-countdown .countdown{max-width:520px}
